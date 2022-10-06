@@ -1,4 +1,4 @@
 Welcome to the forage-lyft-starter-repo wiki!
-<h1>About this</h1>
+<h2>About this</h2>
 <br>
 <p>This wiki.</p>
